@@ -1,0 +1,320 @@
+[
+  {
+    "source": "business-analysis.json",
+    "data": {
+      "title": "Business-Analysis",
+      "content": "InfoTekGuide|Business Analysis top of page Skip to Main Content Business Analysis Enroll and Pay Time: 24 hours Prerequisite: Prior Project Management Education or Business or People Management Experience is preferred. Course overview: This course is structured around a series of activities in which you gain practical modeling experience. In the context of a real-world case study, you apply best practices in business requirement gathering, documentation and stakeholder management to help you fulfill your crucial role as a business analyst. \u200b Students can combine modules to get a combo discount. Each module cost separately. Module 1: Business Analysis (ECBA / CBAP - Certification) Duration: 24 hours Course Content Introduction to business analysis \u2022 The rationale for business analysis \u2022 The development of business analysis \u2022 The scope of business analysis \u2022 The responsibilities of a business analyst Competencies of the business analyst \u2022 The Business Analysis Maturity Model \u2022 The competencies of a business analyst Business strategy analysis \u2022 The strategic context \u2022 Strategic analysis techniques \u2022 SWOT analysis \u2022 Implementing strategy The Business Analysis Process Model \u2022 The life cycle for business analysis \u2022 Creative problem-solving approach \u2022 Stages of the process model \u2022 Deliverable and techniques for each stage Investigation techniques \u2022 Interviewing and workshops \u2022 Observation approaches \u2022 Scenarios and prototyping \u2022 Quantitative investigation techniques \u2022 Documenting the business situation Stakeholder analysis and management \u2022 Categorizing stakeholders \u2022 Analyzing stakeholders \u2022 Stakeholder management Modeling the business system \u2022 Soft systems methodology \u2022 Documenting business situations \u2022 Business perspectives \u2022 Business activity models \u2022 Business events and business rules \u2022 Performance measures \u2022 Gap analysis Modeling business processes \u2022 Organisational view of processes \u2022 Value chain and value propositions \u2022 Business process modeling techniques \u2022 Improving business processes AS-IS vs TO-BE \u200b Strategy Development - SWOT Analysis - Business Canvas - Product | Customer | Competitor Analysis - Business Case Creation - Product / Project Financial Valuation - Project Planning \u200b Final Project + Exam Preparation wire frame Financial Model tableau-logo wire frame 1/20 Gathering the requirements \u2022 Requirements engineering framework \u2022 Actors in requirements engineering \u2022 Requirements elicitation \u2022 Requirements analysis \u2022 Requirements validation Documenting and managing requirements \u2022 The requirements document \u2022 The requirements catalog \u2022 Types of requirement \u2022 Managing requirements Modeling requirements \u2022 Modeling functionality \u2022 Modeling data | SQL | ERD [Entity Relationship Diagram ] Delivering the requirements \u2022 Delivering the solution \u2022 Delivery lifecycles \u2013 waterfall, V model, incremental, iterative Making a business and financial case \u2022 The business case in the project lifecycle \u2022 Identifying options \u2022 Assessing feasibility \u2022 Structure of a business case \u2022 Investment appraisal techniques \u2022 Realizing the benefits Implementing business change \u2022 The change management process \u2022 The emotional impact of change \u200b Agile Scrum Overview \u200b Module 2: Agile Scrum Master / Product Owner Certification (PSM / CSM) Duration: 24 hours \u200b Learn how BA can play a role in Agile as a Scrum Master or Product Owner Agile Scrum Process Agile Scrum Roles Agile Scrum Events Agile Scrum Release Planning Agile Scrum Planning Agile Scrum Product Backlog Definition Agile Scrum Story Definition Agile Scrum Story Estimation | Story Map | Acceptance Criteria Agile Scrum Reporting JIRA - Release | Sprint Planning | Defect Management | Task Assignment | Reporting Final Project + Exam Preparation \u200b Read More \u200b \u200b Module 3: Tableau Duration: 16 hours Learn how BA can leverage data analysis + visualization tool to make business decisions Tableau Overview Database Overview SQL Commands Data Types: CSV vs JSON vs XML Data Connection Data Processing: Join, Filter, Search, Sorting, Calculation, Grouping Data Visualization Data Worksheet Data Dashboard Data Story Creation Business decision making, Forecasting, Reporting Business Intelligence - by making strategical decisions Interactive dashboard Data Reporting Final Project Who should go for this course? This course is designed for individuals who have some basic: leadership skill, people or process management skill and want to grow in Business and Management career path. Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/business-analysis",
+      "tags": [
+        "business analysis",
+        "business analyst",
+        "ba"
+      ]
+    }
+  },
+  {
+    "source": "businessanalyst.json",
+    "data": {
+      "title": "Business Analyst Training",
+      "content": "Business Analyst top of page Skip to Main Content Business Analyst Enroll and Pay Summary: This course is structured around a series of activities in which you gain practical modeling experience. In the context of a real-world case study, you apply best practices in business requirement gathering, documentation and stakeholder management to help you fulfill your crucial role as a business analyst. \u200b Course Specifics: \u200b 1. Introduction to Business Analysis Importance of Effective Business Analysis Role of the BA Standardization and Adaptability \u200b 2. Requirements Planning Role of the BA in Requirements Planning Vision and Scope Document Types of Requirements Stakeholders Business Analysis Plan Homework \u200b 3. Requirements Elicitation Role of the BA in Requirements Elicitation Investigative approach Iterative approach Techniques Interviews Focus groups Requirements workshop: Requirements meeting. Requirements workshop: JAD session Brainstorming Observation Survey Prototype Document analysis Business rules analysis Reverse engineering Product trials Labs Group Project \u200b 4. Requirements Analysis & Design Need for Analysis Using Analysis to get Stakeholder Feedback and Verify and Validate Developing Requirements Value of Modeling Techniques in Analysis Modeling Techniques Organizational model Location model Process/flow models Use case models. Data models State model Types of Requirements Business Rules Analysis Prioritizing Requirements Verifying and Validating Requirements Group Project \u200b 5. Requirements Documentation (BRD) Formal and Informal Documentation and the, Level of Detail Required Writing for Usability and Comprehension Common Requirements Document Defects Components of a Formal Requirements Document Requirements Verification and Validation Requirements Sign-Off UML (Unified Modeling Language) - Labs Group Project \u200b 6. Requirements Management and Communication Throughout the Project and to Decommission Change Management Define a baseline. Define a change management process. Identify the Change Authority Traceability and Its Uses Requirements Attributes Requirements Communication Group Discussion Case Study Group Project \u200b 7. Business Strategy Management Strategy Definition Why do Companies need Strategy? Strategy Formation LAB: SWOT Analysis Five Force Analysis How to define good Strategy? Strategy Execution Strategy Validation Strategy Implementation Challenge Case Studies: Amazon, Apple, and Google Homework Group Project \u200b 8. Enterprise Analysis Definition and Causes Role of the BA on the Enterprise Analysis Team Steps in Enterprise AnalysisDefine the business need. Techniques for root cause analysis Assess capability gaps. SWOT analysis Determine the solution approach. Define the solution scope. Define the business case. Contents of business case Who does what? the BA's limited role in developing a business case? \u200b 9. Management Competencies, Best Practices, and Life Cycle Models Competency Proficiency Project Management Sope / Schedule / Cost Management BA Necessary Competencies Analytical thinking and problem solving Behavioral characteristics Business knowledge Communication skills Interaction skills Software application knowledge Best Practices Use iterative analysis. Focus on process improvement. Apply progressive elaboration. Check as you go. Use the investigative approach. Adopt traceability. Formalize business analysis through standardization. Improve communication through modeling. Life Cycle Models Waterfall Incremental Agile Scrum Project Management Effects on business analysis \u200b 10. BA Leadership skills Communication Skills Leadership Skills Critical Thinking Skills Business Knowledge IT Knowledge \u200b 11. Capstone Project 1/2 bottom of page",
+      "url": "https://www.infotekguide.net/businessanalyst",
+      "tags": [
+        "business analyst",
+        "ba training",
+        "business analysis"
+      ]
+    }
+  },
+  {
+    "source": "business-managenement-training.json",
+    "data": {
+      "title": "Business-Managenement-Training",
+      "content": "PMP, Agile & Business Management Training | InfoTekGuide top of page Skip to Main Content Business & Management Training Management and Leadership skill is essential for your career success. We provide a wide range of training that can prepare you for the job. Our custom training content, case study, group discussion, and tools/technology training coverage will make you an effective leader and provide a competitive advantage. We focus on hands-on labs and real project work in the classroom. \u200b \u200b Certified Scrum Product Owner Project Management(PMP\u00ae) Agile Scrum Master Certification Scaled Agile Framework\u00ae Business Analysis (BA) Lean Six Sigma SAP Fundamental Supply Chain Management BigData Management MS Office MS Project JIRA Project Data Analytics Agile Kanban Business Strategy Anchor 1 bottom of page",
+      "url": "https://www.infotekguide.net/business-managenement-training",
+      "tags": [
+        "business management",
+        "management training"
+      ]
+    }
+  },
+  {
+    "source": "scrummastercertification.json",
+    "data": {
+      "title": "Scrummastercertification",
+      "content": "Agile Scrum Master Certification | infotekguide top of page Skip to Main Content Agile Scrum Master Certification Enroll and Pay Prerequisite: \u200b Basic knowledge of computer.\u200b Course overview: \u200b Scrum is by far the most popular Agile framework for completing complex projects. Originally formalized for software development, Scrum works well for any complex, innovative scope of work. Offering everything that a Scrum Master needs to know to drive a successful Scrum project. Covering the Scrum framework in detail, this course is perfect for candidates focusing on Scrum, and the Scrum Master role in particular. Learning Objectives: \u200b At the end of this course you will be able to: \u2022 Understand and apply the core values and principles of Scrum \u2022 Know the difference between the defined process and Scrum, an empirical process \u2022 Recognize myths that are often attributed with a Scrum implementation \u2022 Implement and practice the entire Scrum framework \u2022 Understand the day-to-day role of a Scrum Master \u2022 Understand how the Scrum Master interacts with the Product Owner and the Scrum Team roles \u2022 Facilitate each of the Scrum ceremonies and understand the reasoning for them. Agile Principles & Scrum Overview: \u200b Agile Principles Lean Principles Process control models Incremental and Iterative product development Shifting the focus on product management Overview of the Scrum process \u200b The Team: \u200b Dedicated cross functional teams Conditions for Self-Organization T-shaped people. \u200b Product Backlog and User Stories: \u200b Product backlog characteristics User Stories Getting your first backlog. \u200b Estimation: \u200b Why comparative estimation works Planning Poker. \u200b Product Backlog Items: \u200b Getting backlog items Ready Slicing User stories. \u200b Sprint Planning: \u200b Team capacity Facilitating the sprint planning meeting The Sprint backlog Sprint Burn down chart. \u200b The Sprint: \u200b Definition of Done How the team should work in a sprint Tools for the Scrum Master Sustainable Pace. \u200b Scrum Roles and Responsibilities: \u200b The Team and building effective teams Scrum Master Responsibilities Product Owner Responsibilities The Scrum Project Community What happens to traditional roles in Scrum? Who should go for this course? \u200b Certified Scrum Master course is helpful for everyone who wants to become smart in implementing Scrum in their organizations. Doing a certification course in Scrum strengthens the Scrum Master's experience. Scrum Master Certification Scrum Master Certification 1/7 Scrum Meetings: Reviews Retrospectives. \u200b Release Planning: Velocity Release Planning Tracking release progress \u200b Scaling Scrum: Scrum of Scrums Scaling the product backlog Scaling across a program and business areas Distributed Teams Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/scrummastercertification",
+      "tags": [
+        "scrum",
+        "scrum master",
+        "scrum certification"
+      ]
+    }
+  },
+  {
+    "source": "scaled-agile-framework.json",
+    "data": {
+      "title": "Scaled-Agile-Framework",
+      "content": "Scaled Agile Framework | infotekguide top of page Skip to Main Content Scaled Agile Framework\u00ae (SAFe\u00ae) Enroll and Pay Time: 32 Hours Prerequisite: 5+ years of experience in software development, testing, business analysis, product, or project management 3+ years of experience in Agile One or more relevant Agile certifications Course overview: Lead a Lean-Agile transformation by leveraging the practices and principles of the Scaled Agile Framework\u00ae (SAFe\u00ae). Launch Agile Release Trains, build a continuous delivery pipeline and DevOps culture, and empower a Lean Portfolio and master what it takes to successfully implement SAFe in the enterprise. Summary: Lead an enterprise Lean-Agile transformation Implement the Scaled Agile Framework (SAFe) Empower with a Lean Portfolio Align the organization to a common language and way of working Perform value stream identification Launch and support Agile Release Trains and coordinate large solutions Build and execute an implementation rollout strategy Configure the Framework for a specific enterprise context Continue the learning journey and become enabled to train other SAFe roles in the enterprise Main Topics: Introducing the Scaled Agile Framework (SAFe) Embracing a Lean-Agile Mindset Understanding SAFe Principles Experiencing Program Increment (PI) Planning Exploring, executing, and releasing value Leading a Lean-Agile Enterprise Empowering a Lean Portfolio Building Large Solutions Implementing SAFe\u00ae Reaching the SAFe Tipping Point Designing the Implementation Launching an ART Coaching ART Execution Extending to the Portfolio Sustaining and Improving Becoming an SAFe 4 Program Consultant (SPC) \u200b Who should go for this course? This course is intended for those who will be materially and directly involved in a SAFe adoption. This includes practitioners, change agents, and consultants responsible for implementing Agile programs and portfolios as part of an enterprise Lean-Agile change initiative \u200b \u200b Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class Applied SAFe\u00ae Architecture 1/9 bottom of page",
+      "url": "https://www.infotekguide.net/scaled-agile-framework",
+      "tags": [
+        "agile",
+        "safe",
+        "scaled agile",
+        "agile framework"
+      ]
+    }
+  },
+  {
+    "source": "project-management.json",
+    "data": {
+      "title": "Project-Management",
+      "content": "InfoTekGuide|Project Management Professional top of page Skip to Main Content Project Management Professional -PMP\u00ae Enroll and Pay This PMP\u00ae training program is designed to help aspiring professionals earn PMP\u00ae credential and empower the current & future project managers to manage project efficiently & effectively through the Project Management Life cycle. Course Content \u200b 1. Introduction to Project Management Professional Definition of a project Project management processes and knowledge areas The role of a project manager Project life cycles and organizational structures Group Discussion \u200b 2. Project Management Function Role of the PM, Program Manager, PMO Key Stakeholders Types of Projects and its application Group Discussion Homework \u200b 3. Project Integration Management Developing a project charter Developing a project management plan Directing and managing project work Monitoring and controlling project work Performing integrated change control Closing the project or phase Quiz 2 Group Project \u200b 4. Scope Management Planning scope management Collecting requirements Defining scope Creating the Work Breakdown Structure (WBS) Validating and controlling scope Group Project \u200b 5. Schedule Management Planning schedule management Defining activities Sequencing activities Estimating activity resources and durations Developing and controlling the project schedule Group Project \u200b 6. Cost Management Planning cost management Estimating costs Determining the budget Controlling costs Group Project \u200b 7. Risk Management & Risk Management II Planning risk management Identifying risks Performing qualitative and quantitative risk analysis Developing risk responses Monitoring and controlling risks Group Project \u200b Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Agile Scrum BA Role 1/12 8. Quality Management Planning quality management Performing quality assurance Performing quality control Planning resource management Acquiring, developing, and managing the project team Managing the project team Quiz Homework \u200b \u200b 9.. Procurement Management Planning procurement management Conducting procurement Controlling procurement Closing procurement \u200b 10. Team and Stakeholder Communication Identifying stakeholders Planning stakeholder engagement Managing stakeholder engagement Monitoring stakeholder engagement Code of ethics and professional conduct Responsibility to stakeholders Balancing competing interests Group Discussion Quiz \u200b 11. PMP/CAPM Exam Preparation Tips and strategies for passing the PMP exam. Sample questions and practice exams & Quiz Test-taking strategies. Who should go for this course? Quality Analyst, Business Analyst, Programmer, Service Desk and Manager - who wants to move in a leadership role. \u200b Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/project-management",
+      "tags": [
+        "project management",
+        "pmp",
+        "pm training"
+      ]
+    }
+  },
+  {
+    "source": "six-sigma.json",
+    "data": {
+      "title": "Six-Sigma",
+      "content": "InfoTekGuide|Six Sigma top of page Skip to Main Content Six Sigma Enroll and Pay Time: 40 hours Prerequisite: Some management or leadership experience is preferred and basic computer skill is required Course overview: Competition is forcing firms to eliminate non-value added work and output inconsistency. While the concept of Lean addresses the former problem by removing process waste, the Six Sigma methodology solves the latter problem by minimizing process variation. This comprehensive course on all aspects of Lean and Six Sigma, gives you hands-on experience with essential quality improvement tools and techniques. \u200b Students who successfully execute a Lean Six Sigma Project for an organization with documented evidence of process improvement results will also be eligible to receive a Lean Six Sigma Black Belt certification. Course Content Define Phase Introduction to Six Sigma Six Sigma Fundamentals How to Select Projects Scoping Your Project (High-level process maps,COPIS) Project Mandates \u2013 Building Your Business Case Building Your Project Team Measure Phase Process Mapping Root Cause Analysis (Fishbone Diagrams, TreeDiagrams, etc.) FMEAs Data Collection (Sampling Strategies, Sample Size, Data Collection Sheets) Static Statistics Graphical Tools (Pareto's, Histograms, Box Plots,etc.) Dynamic Statistics Process Capability (Cp, Cpk, Pp, Ppk) Measurement System Analysis/Gage R & R \u200b Analyze Phase Multi-Vari Analysis Inferential Statistics Introduction to Hypothesis Testing Hypothesis Testing Normal Data (Z-, T-, and F-Tests; ANOVAs) Hypothesis Testing Non-Normal Data (1-Sample Sign, 1-Sample Wilcoxon, Mood\u2019s Median, Proportions tests) Hypothesis Testing Discrete Data (Goodness of Fit, Chi Square Contingency Tables) \u200b Improve Phase Lean Tools (5S, Cellular Design, Plant Layout, POUS, Kanbans, etc.) Correlation Simple Linear Regression Multiple Linear Regression Design of Experiments (Full Factorials) \u200b Control Phase Human Side of Change Dealing with Resistance Improved Process Capability Analysis Poka-Yoke Risk Analysis Statistical Process Control (SPC) Six Sigma Control Plans \u200b \u200b Test Preparation \u200b Who should go for this course? \u200b Quality Analyst, Business Analyst, Programmer, Service Desk and Manager - who wants to move in leadership role. \u200b Special notes: \u200b \u200b Additional Theory + Labs \u200b \u200b \u200b 1/7 Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/six-sigma",
+      "tags": [
+        "six sigma",
+        "lean",
+        "process improvement"
+      ]
+    }
+  },
+  {
+    "source": "quality-asurance-training.json",
+    "data": {
+      "title": "Quality-Asurance-Training",
+      "content": "Quality Assurance Training: Become a Certified QA Tester | InfoTekGuide top of page Skip to Main Content Quality Assurance Training \u200b Quality Assurance and Automation skill is essential for your career success. We provide a wide range of training that can prepare you for the job. Our custom training content and tools/technology training coverage will make you an effective leader and provide a competitive advantage. We focus on hands-on labs and real project work in class room. \u200b \u200b Quality Assurance Web Service Testing Manual & Automation Combo UFT Selenium Web Automation Jenkins Automation Junit Jira Database (Oracle) Six Sigma GIT Agile Scrum AWS Python Software Quality Assurance Java Service Oriented Architecture Busniess Analyst Combo Anchor 1 bottom of page",
+      "url": "https://www.infotekguide.net/quality-asurance-training",
+      "tags": [
+        "quality assurance",
+        "qa",
+        "testing",
+        "qa training"
+      ]
+    }
+  },
+  {
+    "source": "quality-asurance-trainings.json",
+    "data": {
+      "title": "Quality-Asurance-Trainings",
+      "content": "InfoTekGuide|Quality-Assurance top of page Skip to Main Content Quality Assurance [QA] ( ISTQB - Exam Preparation ) Enroll and Pay Prerequisite: Basic computer skill is needed. Course overview: \u200b This course is designed to teach Software Testing and Quality Assurance in a hands-on manner and prepare the participants for a career in this field. The course will provide instruction and hands-on training for the students to feel confident and begin working in the industry as a Software Tester or QA Analyst. Students can combine modules to get a combo discount. \u200b Course Content: Module 1 : Manual QA Testing ( ISTQB - Exam Preparation ) \u200b Software Quality Assurance and Testing Basics What is Software Quality Assurance (SQA), SQA vs. Software Testing The profession of SQA Knowledge and skill areas for SQA and Testing Prevention v/s Detection SDLC \u2013 Software Development Life Cycle Patterns or Approaches of SDLC Testing Principles Requirements Analysis and more about testing basics What are software requirements (use case) Types of software requirements (functional vs Non-functional) Analysis Techniques Requirements Quality Analysis STLC \u2013 Software Testing Life Cycle Defect Life Cycle Types of testing, black box, white box, sanity testing, regression testing \u200b Test Planning & Documentation Test Plan Test Case Traceability Matrix Test Reports \u200b + Project work \u200b \u200b \u200b\u200b\u200b\u200b\u200b Who should go for this course? This course is designed for individuals who have some basic computer experience and wish to prepare as a Software Tester or Quality Assurance Analyst. The related experience might include familiarity with Microsoft Windows, Microsoft Office and using Internet browsers. Special notes: Multiple hands-on projects Exam simulation + Quizzes will be provided Support for Resume preparation Support for Mock Interview Support for Job Placement \u200b SOAPUI SQL git SOAPUI 1/15 Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/quality-asurance-trainings",
+      "tags": [
+        "quality assurance",
+        "qa",
+        "software testing"
+      ]
+    }
+  },
+  {
+    "source": "uft-test-automation.json",
+    "data": {
+      "title": "Uft-Test-Automation",
+      "content": "InfoTekGuide|UFT Test Automation top of page Skip to Main Content UFT Test Automation Enroll and Pay Time: 32 Hours Prerequisite: Basic computer skill is required. Course overview: HP UFT is a very popular test automation tool that allows users to automate wide variety of test including GUI, Web and API application tests. Students will learn how to use this tool to automate tests. This course will help students to jump start their career in ever growing automation testing field. Course Content: Web Test Automation Overview Automation Test Life Cycle Different Application types Overview of Web Apps and HTML Automate Web Application test cases using GUI scripts Object Repositories Object Identification techniques Verification using Check Points Parameterizing data using data tables Introduction to programming using VBScript Overview of Web Services Types of Web services \u2013 SOAP and REST Overview of Data types \u2013 XML, JSON Automate Web Service test using API scripts Project work \u200b Who should go for this course? Quality Analyst, Service Engineer, System Admin Special notes: Exam simulation + Quizzes will be provided Support for Resume preparation Support for Mock Interview Support for Job Placement Additional Materials: Theory + Labs 1/5 Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/uft-test-automation",
+      "tags": [
+        "uft",
+        "test automation",
+        "automation testing"
+      ]
+    }
+  },
+  {
+    "source": "webservicetesting.json",
+    "data": {
+      "title": "Webservicetesting",
+      "content": "Web Service Testing top of page Skip to Main Content Web Service Testing Enroll and Pay Summary: This course will teach students Web Services concept and how to test Web Services using open source tools like SOAPUI and POSTMAN \u200b Course Specifics: \u200b The Emergence of Microservices Architecture Web services overview REST vs SOAP Overview Web Services use cases Explore the ideal software development practice. Learn how fine-grained Service-Oriented Architecture (SOA) can help to achieve the ideal Learn how Microservice attempts to achieve the ideal SOA benefits \u200b\u200b Microservice Design Principles Designing small microservices Designing independent microservices Designing resilient microservices \u200b\u200b Integrating Microservices Understand design goals when integrating microservices. Explore effective message form at sand lightweight inter-service communication approaches Review the pros and cons of various service communication patterns. \u200b\u200b Microservice Technologies Enable the development, deployment, and support of microservices using popular technologies. \u200b Decomposing the Monolith Using monolithic decomposition as an approach toward application modernization Review successful decomposition patterns. Decompose monolithic application using helpful practices. \u200b\u200b Deploying and Maintaining Microservices Explore the intersection of DevOps and microservices. Leverage virtual, cloud, and containerized environments for microservice deployment. Discover how to monitor a microservices environment and take appropriate action to enable scaling or react to system faults. 1/2 bottom of page",
+      "url": "https://www.infotekguide.net/webservicetesting",
+      "tags": [
+        "web service testing",
+        "api testing",
+        "soap",
+        "rest"
+      ]
+    }
+  },
+  {
+    "source": "quickbooks.json",
+    "data": {
+      "title": "Quickbooks",
+      "content": "Quickbooks | infotekguide top of page Skip to Main Content Accounting+QuickBooks\u00ae Enroll and Pay Prerequisite: \u200b Basic knowledge of accounting and computer experience is preferred. Course overview: This course introduces students to the fundamentals of financial accounting practice. Students' understanding of key accounting concepts, recording and measuring methods, and disclosure requirements will be developed. Students will learn the process of identification, measurement, recording and communication of financial information through general purpose financial reports using the accrual bases of accounting. Specific issues relating to inventory, non-current assets, liabilities, and equity are examined. Research skills are introduced and students will perform practical research. QuickBooks software labs will give students hands-on accounting experience. Course Content Introduction to Accounting and Business Nature of Business and Accounting Generally Accepted Accounting Principles (GAAP) The Accounting Equation Assets vs Liability Owner Equality Tangible vs non-Tangible Assets Business Transactions and the Accounting Equation Financial Statements To gain an overview of the course and the topics to be covered To know how QuickBooks works and how you can get around in QuickBooks Working with Bank Accounts Working with Vendors Working with Various types of transactions/invoices Working with Revenue Accounts Working with Payment Accounts Creating Income sheet Creating Balance sheet Creating Cash Flow Statement Generating Financial Reports Tracking and Paying Sales Tax Customize Forms and Reports Account Tracking and Re-consolidation \u200b \u200b Special notes: \u200b Additional Theory + Labs \u200b QuickBooks\u00ae QuickBooks\u00ae 1/3 Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/quickbooks",
+      "tags": [
+        "quickbooks",
+        "accounting",
+        "bookkeeping"
+      ]
+    }
+  },
+  {
+    "source": "office-admin.json",
+    "data": {
+      "title": "Office-Admin",
+      "content": "InfoTekGuide|Office Admin top of page Skip to Main Content Office Administration Training Enroll and Pay Time: 30+ Hours Prerequisite: \u200b Student should have desire to learn computer for office administration. Course overview: Office Administration course is designed for students who wants to manage office/business day-to-day operation using computer. The course covers a great deal of computer tools/technology so students feel confident to perform their work and be efficient in their role by using right tool for right jobs. Course is very hands-on students do not need to memorize the concepts, it would be naturally understood by practicing labs and homework. Course Content: \u200b \u2022 Introduction to Computer hardware/ Software \u2022 Computer Usages/ Advantage \u2022 Electronic mail - Draft Email, Setup meeting, Email Formatting \u2022 Using the Internet - Surfing Website, Searching , Bookmarking \u2022 Microsoft Word - Table, Chart, Letter, Document Formatting \u2022 Microsoft Excel - Table, Chart, Formula, Pivot table \u2022 Microsoft PowerPoint - Draft Impressive Slides content \u2022 MindMap for creating options thinking/brainstorming/workshop \u2022 Quickbooks Accounting, Budgeting and Financial Statements \u2022 Project Management: Scheduling, Communication, Stakeholder Management Special notes: We support students for job placement We support students for resume preparation and LinkedIn profile creation We prepare students for interview We provide student extra project work so they can build confidence All software will be installed on student's machine All materials/books will be provided Our Instructors are Subject Matter Expert and bring Real Life Experience to classroom Accounting Quick Book Internet Usage Accounting 1/12 Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/office-admin",
+      "tags": [
+        "office admin",
+        "office administration",
+        "microsoft office"
+      ]
+    }
+  },
+  {
+    "source": "office-administartion-training.json",
+    "data": {
+      "title": "Office-Administartion-Training",
+      "content": "Professional Office Administration Course & Certification | InfoTekGuide top of page Skip to Main Content Office Administration Training \u200b Office Administration course is designed for students who want to manage office/business day-to-day operations using a computer. The course covers a lot of computer tools/technology so students feel confident to perform their work and be efficient in their role by using the right tool for the right jobs. The course is very hands-on students do not need to memorize the concepts, it would be naturally understood by practicing labs and homework. Microsoft\u00ae Word Microsoft\u00ae SharePoint Microsoft\u00ae Access Microsoft\u00ae Excel Microsoft\u00ae PowerPoint Accounting+QuickBooks\u00ae Microsoft\u00ae Outlook Microsoft\u00ae MS Project MS Office Busniess Analyst bottom of page",
+      "url": "https://www.infotekguide.net/office-administartion-training",
+      "tags": [
+        "office administration",
+        "admin training"
+      ]
+    }
+  },
+  {
+    "source": "digital-marketing.json",
+    "data": {
+      "title": "Digital-Marketing",
+      "content": "InfoTekGuide|Digital Marketing top of page Skip to Main Content Digital Marketing Enroll and Pay Time: 24 hours \u200b \u200b \u200b Prerequisite: \u200b Students should have basic computer skills and be comfortable navigating online. \u200b \u200b \u200b Course Overview: Students in this course will explore the development, production and implementation of digital-marketing delivery methods including, but not limited to, email marketing, web-based marketing, search-engine optimization (SEO), online advertising, and social media. Course is very hands-on students do not need to memorize the concepts, it would be naturally understood by practicing labs and homework. \u200b \u200b \u200b Course Content: \u200b Introduction to Digital Marketing Introduction to WordPress Marketing Communication Concepts SEO and Web Analytics Social Media Marketing Content Marketing and Digital Copy Writing Writing Advertising Copy Paid Advertising and Marketing Advertising on Social Media Platforms E-mail Marketing Mobile Digital Marketing 1/8 Who should go for this course? \u200b Working professionals wanting to understand the digital marketing space. Beginners looking to learn more about digital marketing strategy and execution. Existing marketing professionals wanting to up their game in digital marketing. Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/digital-marketing",
+      "tags": [
+        "digital marketing",
+        "marketing",
+        "seo",
+        "social media"
+      ]
+    }
+  },
+  {
+    "source": "comptiaa.json",
+    "data": {
+      "title": "Comptiaa",
+      "content": "InfoTekGuide|CompTIAA+ top of page Skip to Main Content CompTIA A+ Certification Enroll and Pay Prerequisite: Basic computer skill is needed. Course overview: \u200b CompTIA A+ is the industry standard for establishing a career in IT and the preferred qualifying credential for technical support and IT operational roles. CompTIA A+ candidates are better prepared to troubleshoot and problem solve a wider variety of issues, ranging from networking and operating systems to mobile devices and security. \u200b Students can combine modules to get a combo discount ($1500). \u200b Course Content: Module 1 : CompTIA A+ 220-1001 Duration: 24 hours ($950) CompTIA A+ 220-1001 covers mobile devices, networking technology, hardware, virtualization and cloud computing and network troubleshooting. \u200b Computer Fundamentals: Mobile Devices \u200b Laptop Hardware and Components Laptop Display Components Laptop Features Types of Other Mobile Devices Accessories and Ports Network Connectivity and Application Support Device Synchronization Networking Technology Networking Hardware, Services, and Configuration Concepts Wireless and Internet Connection Types and Their Features IoT Devices and the Smart Home Install and Configure a Basic Home and Small Business Network Hardware PC Hardware and Use Cases Cables and Connectors Internal Hardware Components PC Storage Printer and Multi-function Devices virtualization and cloud computing Examining the Case for Virtualization and Cloud Computing Virtualization in the Real World Cloud Computing in the Real World + Project work \u200b Module 2 : CompTIA A+ 220-1002 Duration: 24 hours ($950) \u200b CompTIA A+ 220-1002 covers installing and configuring operating systems, expanded security, software troubleshooting and operational procedures. \u200b Operating systems Common Operating Systems and Their Purposes Features of Microsoft Windows Versions OS Installation Considerations and Upgrade Methods Using Microsoft Command-Line Tools Using Microsoft OS Features and Tools Using the Windows Control Panel and Settings Utilities Application Installation and Configuration Configure Client-side Windows Networking macOS Features and Tools Linux Features and Tools Security Physical Security Logical Security Wireless Authentication and Encryption Malware Prevention Social Engineering, Threats, and Vulnerabilities Permissions and Encryption in Windows Securing Workstations: Best Practices Securing Mobile Devices Decommissioning Storage Securely Securing SOHO Networks software troubleshooting Solving Microsoft Windows OS Issues Solving Mobile OS Issues Malware Mitigation Operational procedures Documentation, Professionalism, and Environmental Factors Licensing, Privacy, and Playing It Safe Change Management and Disaster Recovery Scripting and Remote Access \u200b + Project work \u200b \u200b Special notes: Multiple hands-on projects Exam simulation + Quizzes will be provided Support for Resume preparation Support for Mock Interview Support for Job Placement \u200b Cisco Network CompTia A+ Certification CompTia A+ Certification Cisco Network 1/3 Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/comptiaa",
+      "tags": [
+        "comptia",
+        "comptia a+",
+        "it certification",
+        "security+"
+      ]
+    }
+  },
+  {
+    "source": "certifications.json",
+    "data": {
+      "title": "Certifications",
+      "content": "InfotekGuide provides certification preparation training with mock exams and exam simulations. Available certifications include: MS Office, Data Analytics, Cyber Security, QA Certification, Docker, Linux, Lean Six Sigma, SQL, Business Analyst, QuickBooks, Python, UFT, Agile Scrum Master, Java, PMP (Project Management Professional), and AWS Certification. We support students through the full certification journey from training to exam readiness.",
+      "url": "https://www.infotekguide.net/certifications",
+      "tags": [
+        "certification",
+        "certifications",
+        "certificate",
+        "cert",
+        "exam",
+        "exam prep",
+        "mock exam",
+        "aws certification",
+        "pmp",
+        "scrum certification",
+        "comptia",
+        "java certification",
+        "python certification",
+        "sql certification"
+      ]
+    }
+  },
+  {
+    "source": "system-engeneering-training.json",
+    "data": {
+      "title": "System-Engeneering-Training",
+      "content": "AWS, Azure & Cloud DevOps Training | InfoTekGuide top of page Skip to Main Content Cloud, DevOps, and System Admin Training Networking and System Administration skills is essential for your career success. We provide a wide range of training that can prepare you for the job. Our custom training content and tools/technology training coverage will make you an effective leader and provide a competitive advantage. We focus on hands-on labs and real project work in the classroom. \u200b \u200b Microsoft Azure AWS Solution Architect Linux Administration Cloud Cyber Security DevOPS Docker Windows Active Directory Jenkins Automation Network+ Python Hadoop Cisco-CCNA-Routing-and-Switching Terraform Windows PowerShell CompTIA A+ Microsoft SQL Server Reporting Services Show More Anchor 1 bottom of page",
+      "url": "https://www.infotekguide.net/system-engeneering-training",
+      "tags": [
+        "system engineering",
+        "systems engineering"
+      ]
+    }
+  },
+  {
+    "source": "appliction-product-support.json",
+    "data": {
+      "title": "Appliction-Product-Support",
+      "content": "Automated Software Engineering (ASE) Training | InfoTekGuide top of page Skip to Main Content Application Product Support Engineering (ASE) Enroll and Pay Time: 32 Hours Prerequisite: Basic computer experience. Course overview: This course is designed to teach the Application Product Support Engineering Project in a hands-on manner and prepare the participants for a career in this field. The course will provide instruction and hands-on training for the students to feel confident and begin working in the industry as an Application Product Support Engineering Project. Course Content: Linux System Administration Overview Installation and Configuration Booting and Shutting Down Linux Managing Software and Devices Managing Users and Groups The Linux File System Using NFS to access Remote File Systems. SQL Introducing SQL Retrieving Data with SQL WHERE to filter Relational Database and SQL Grouping and Summarizing Results Using standard SQL functions Inserting, Updating, and Deleting Data \u200b \u200b SDLC Includes a plan for how to develop, alter, and maintain a software system. 7 Phases of SDLC Planning System Analysis & Requirements System Design Development Integration & Testing Implementation Operations & Maintenance \u200b Shell Scripting Comparing Popular Shells Kom Shell Compatibility for Bash Kom and Bash Shell Advantages/Disadvantages Shell Programming Language String Manipulation Command Line Processing Functions Command Functions CI/CD DevOps Two Pillars of Successful DevOps Ticketing Tools \u200b Ticketing system for Training for IT Support Service-Now Ticketing System \u200b Reporting Tools \u2013 Informatica, Tableau Business Intelligence and it\u2019s important concepts Various BI Tools and how they can be used together for a great effect Decision- Making Process in an enterprise and steps involved Setting up and installation of various BI tools Implementing Data aggregation and data blending Tableau \u200b Job Scheduling Tools \u2013 Autosys, Cron Who should go for this course? \u200b This course is designed for individuals who have some basic computer experience and wish to prepare as an Application Product Support Engineering. The related experience might include familiarity with Microsoft Windows, Microsoft Office and using the Internet browsers. Special notes: Exam simulation + Quizzes will be provided Support for Resume preparation Support for Mock Interview Support for Job Placement SDLC Linux Jira SDLC 1/4 bottom of page",
+      "url": "https://www.infotekguide.net/appliction-product-support",
+      "tags": [
+        "application support",
+        "product support",
+        "tech support",
+        "support",
+        "help",
+        "technical support",
+        "customer support"
+      ]
+    }
+  },
+  {
+    "source": "corporate-training-services.json",
+    "data": {
+      "title": "Corporate-Training-Services",
+      "content": "Corporate Training Services: Upskill Your Workforce | InfoTekGuide top of page Skip to Main Content Corporate Training Services \u200b Even perfect technologies and processes lose value unless employees are prepared to deliver consistently and completely. Employee training programs must address a client\u2019s business objectives and solve business problems. \u200b we have extensive experience building well-organized and actionable training programs for companies. Whether you need training support for a major change effort, an employee development initiative, or just to enhance your current training programs, we know how to break down even the most complex ideas in ways that make them easy for people to understand. \u200b Corporate Training Service: Build custom content for your company in addition to our off-the-shelf courses. We can help you train new hires and conduct specialized IT training. Our training experts teach your training leaders how to transform employees so their success continues beyond the classroom. Corporate Training services including: Agile Scrum/ Kanban Training Leadership Training UFT Training Selenium Training Quality Automation BigData Training ASP.NET MVC Training Project Management Training Lean Process Management MicroService Architecture DevOps Training Docker Training Operation Optimization Business Strategy Development Product Valuation / Project Valuation Proof Of Concepts Application Architecture EC2 / Cloud Computation \u200b \u200b Let us know - if you are looking for a specific technical/management training and will come up with the plan to support your needs. \u200b For more info contact Us bs 1/18 Anchor 1 bottom of page",
+      "url": "https://www.infotekguide.net/corporate-training-services",
+      "tags": [
+        "corporate training",
+        "corporate",
+        "enterprise training"
+      ]
+    }
+  },
+  {
+    "source": "corporate-training-space.json",
+    "data": {
+      "title": "Corporate-Training-Space",
+      "content": "Corporate Training Space in Illinois | InfoTekGuide top of page Skip to Main Content Corporate Training Space Instead of worrying about training employees in a boardroom or hotel conference room, companies can rent training rooms at the Schaumburg location. Our facilities have a variety of rooms available, conference rooms and classrooms to suit your training needs. We handle everything from set-up to catering and equipment, so you can focus on giving your employees the training they need. The following pictures show our office layout, classroom, and office details. We have optimum training needs. Layout IMG_6356 IMG_6374 Layout 1/5 Let's start building a plan for you. Contact Us to set up a tour. Anchor 1 bottom of page",
+      "url": "https://www.infotekguide.net/corporate-training-space",
+      "tags": [
+        "corporate space",
+        "training space",
+        "classroom"
+      ]
+    }
+  },
+  {
+    "source": "combo-corporate-training-discount.json",
+    "data": {
+      "title": "Combo-Corporate-Training-Discount",
+      "content": "Corporate Training Discounts & Combo Packages | InfoTekGuide top of page Skip to Main Content Combo / Corporate Training Discount Register for more training and get more discount.By joining Combo Training Discount plan, not only can get more classes but you will pay less than what you think. \u200b Infotek has also Corporate Employee Training Discount that offers especial discount for Corporate Employees. Contact us to know more about our plans. \u200b $1,500 for \u200b 1 Course $2,000 for \u200b 2 Courses $4,000 for \u200b 4 Courses Corporate Employee \u200b Discount Contact Us for Registeration Contact Us for Registeration Contact Us for Registeration Contact Us for Registeration bottom of page",
+      "url": "https://www.infotekguide.net/combo-corporate-training-discount",
+      "tags": [
+        "combo",
+        "discount",
+        "corporate discount",
+        "bundle"
+      ]
+    }
+  },
+  {
+    "source": "groups.json",
+    "data": {
+      "title": "Groups",
+      "content": "Custom Group Training Programs for Teams | InfoTekGuide Log In New to this site? Sign Up Email Password Forgot password? Forgot password? Log In",
+      "url": "https://www.infotekguide.net/groups",
+      "tags": [
+        "group",
+        "groups",
+        "group training",
+        "team training"
+      ]
+    }
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "source": "privacypolicy.json",
+    "data": {
+      "title": "Privacy Policy",
+      "content": "Privacy Policy | SMP top of page Skip to Main Content \ud83d\udd12Privacy Policy Schaumburg Marketplace ePortal Effective Date: [02/25/2026] \u200b Schaumburg Marketplace (\"we,\" \"our,\" or \"us\") is committed to protecting the privacy, confidentiality, and security of our users, members, businesses, and visitors. This Privacy Policy explains how we collect, use, protect, and manage your information. 1. Information We Collect \u200b We may collect the following types of information: \u200b \ud83d\udd39 Personal Information Name Business name Address Email address Phone number Billing information Payment details (processed securely via third-party providers) \u200b \ud83d\udd39 Business Information Company profile details Service descriptions Logos and branding materials Job postings Event listings Promotional content\u200b \u200b \u200b \ud83d\udd39 Technical Information IP address Browser type Device information Cookies and tracking data Usage behavior on the platform \u200b 2. How We Use Your Information \u200b We use collected information to: \u2714 Provide and manage business listings \u2714 Process memberships and subscriptions \u2714 Facilitate transactions \u2714 Improve platform performance \u2714 Communicate updates, offers, and announcements \u2714 Enhance customer experience \u2714 Ensure security and fraud prevention \u2714 Comply with legal obligations We use data responsibly and transparently. \u200b 3. Data Protection & Security \u200b We implement industry-standard safeguards including: Secure hosting environments Encrypted data transmission (SSL) Controlled administrative access Payment gateway security compliance Regular system monitoring While we take reasonable steps to protect data, no digital platform can guarantee absolute security. \u200b 4. Payment Protection \u200b All payment transactions are processed through secure third-party payment gateways. We do not store full credit card numbers on our servers. Payment processors are responsible for compliance with: PCI-DSS standards Payment encryption protocols Fraud detection and prevention Users are encouraged to verify payment details before submission. \u200b 5. Data Sharing & Third Parties \u200b We do not sell personal information to third parties. Information may be shared only when: Required to provide services (e.g., payment processors) Required by law or legal process Necessary to protect rights, safety, or security \u200b 6. Cookies & Tracking Technologies \u200b We may use cookies to: Improve user experience Analyze traffic Personalize content Monitor platform performance Users may adjust browser settings to disable cookies if desired. \u200b 7. User Rights \u200b Users may: Request access to their personal data Request corrections Request deletion (subject to legal obligations) Opt out of marketing communications \u200b Requests may be submitted to: \ud83d\udce7 info@Schaumburgmarketplace.com \u200b 8. Third-Party Links Our platform may contain links to third-party websites. We are not responsible for the privacy practices or content of external sites. \u200b 9. Policy Updates We reserve the right to update this Privacy Policy at any time. Updates will be posted on this page with a revised effective date. \u200b \u200b \u200b \u200b bottom of page",
+      "url": "https://www.schaumburgmarketplace.net/privacypolicy",
+      "tags": [
+        "privacy",
+        "privacy policy",
+        "data",
+        "personal information"
+      ]
+    }
+  },
+  {
+    "source": "termsandconditions.json",
+    "data": {
+      "title": "Terms & Conditions",
+      "content": "Terms & Conditions | SMP top of page Skip to Main Content Terms and Conditions Schaumburg Marketplace ePortal \u200b Effective Date: [ 02/25/26 ] By accessing or using Schaumburg Marketplace, you agree to comply with these Terms & Conditions. 1. Acceptance of Terms By using this platform, you acknowledge that you have read, understood, and agreed to these terms. If you do not agree, please discontinue use of the website. \u200b 2. User Responsibilities Users agree to: Provide accurate and truthful information Maintain updated business details Operate lawfully and ethically Avoid fraudulent, misleading, or harmful activities Respect intellectual property rights \u200b 3. Membership & Subscription Terms Membership fees are billed according to selected packages. Fees are non-refundable unless otherwise stated in written agreement. Subscription terms renew as outlined in the selected plan. Failure to comply with terms may result in suspension or termination. \u200b 4. Platform Rights Schaumburg Marketplace reserves the right to: \u2022 Approve, reject, or remove listings \u2022 Modify services, pricing, or features \u2022 Suspend or terminate accounts \u2022 Update policies without prior notice \u200b 5. Payment Terms Payments must be made in full before activation of services. Users are responsible for accurate billing information. Chargebacks without valid cause may result in account termination. All payment disputes must be submitted in writing. \u200b 6. Intellectual Property All content on this website including: Text Graphics Layout Branding Software Design elements are the property of Schaumburg Marketplace unless otherwise stated. \u200b Unauthorized reproduction is prohibited. bottom of page",
+      "url": "https://www.schaumburgmarketplace.net/termsandconditions",
+      "tags": [
+        "terms",
+        "terms and conditions",
+        "agreement",
+        "legal"
+      ]
+    }
+  },
+  {
+    "source": "disclaimers.json",
+    "data": {
+      "title": "Disclaimers",
+      "content": "Disclaimers | SMP top of page Skip to Main Content \u2696 Disclaimers 1. General Disclaimer Schaumburg Marketplace provides a digital platform for business promotion and community engagement. We do not guarantee: Specific sales results Revenue increases Business performance outcomes Customer engagement levels Results vary based on individual business efforts and market conditions. \u200b 2. Accuracy Disclaimer While we strive for accuracy: We do not guarantee completeness or reliability of listings. Business information is provided by members. We are not responsible for typographical errors or outdated content. Users should verify information directly with businesses. \u200b 3. Trademark & Logo Usage Disclaimer Businesses submitting logos, trademarks, or branding materials confirm that: They own the rights to use such materials They have legal authorization to publish them Schaumburg Marketplace is not liable for trademark infringement resulting from user-submitted content. Any claims regarding intellectual property violations must be submitted in writing. \u200b 4. Third-Party Services Disclaimer We are not responsible for: Third-party service providers External websites Vendor disputes Product quality issues Transactions between customers and businesses are conducted independently. \u200b 5. Limitation of Liability To the fullest extent permitted by law, Schaumburg Marketplace shall not be liable for: Indirect or consequential damages Business interruption Data loss Revenue loss Service delays Use of the platform is at your own risk. \u200b 6. Indemnification Users agree to indemnify and hold harmless Schaumburg Marketplace from claims, damages, or legal actions resulting from: Violation of these terms Misuse of the platform Intellectual property infringement Fraudulent or unlawful activity \u200b \u200b bottom of page",
+      "url": "https://www.schaumburgmarketplace.net/disclaimers",
+      "tags": [
+        "disclaimer",
+        "disclaimers",
+        "liability",
+        "legal notice"
+      ]
+    }
+  }
+]

@@ -1,0 +1,141 @@
+[
+  {
+    "source": "about-us.json",
+    "data": {
+      "title": "About-Us",
+      "content": "InfoTekGuide|About Us top of page Skip to Main Content About Us At InfoTekGuide, we are more than just a training provider\u2014we are a catalyst for career transformation and organizational growth. Since our inception in 2016 , we have proudly served as a trusted partner for individuals and enterprises seeking world-class IT training, consulting, and staffing solutions. Headquartered in Schaumburg, Illinois , and backed by over eight years of proven success, we have helped hundreds of learners and professionals upskill, reskill, and thrive in today\u2019s ever-evolving digital landscape. \u200b As technology rapidly advances, so do we. InfoTekGuide is growing at an exceptional pace, fueled by innovation, creativity, and a passion for delivering real results . Our expert-designed training programs span the most in-demand domains\u2014 Cloud Computing, Cybersecurity, Data Analytics, DevOps, Business Analysis, Quality Assurance, Artificial Intelligence, Internet of Things (IoT), Robotics, and IT Management . \u200b We offer multiple learning formats including l ive classroom instruction, online sessions, hybrid models, onsite corporate training, and flexible offsite learning, tailored to meet the unique needs of every learner and business. \u200b Whether you're a career starter, career changer, or an enterprise seeking custom upskilling for your team, InfoTekGuide is your strategic partner in achieving digital excellence. Our Vision To become the #1 trusted and preferred IT training provider in the Chicago area and to expand our impact globally , empowering individuals and organizations through technology and innovation. Our Mission To deliver a transformative educational experience by providing high-quality, relevant, and accessible training programs that enable our students to realize their career aspirations and unlock their full potential. \u200b Our Core Values Integrity First: We conduct every action with honesty, transparency, and ethical responsibility. Customer-Centric Approach: We prioritize the needs of our clients and students by delivering measurable value and tailored solutions. Commitment to Excellence: We continually improve our programs, processes, and platforms to stay ahead of industry trends. Equal Opportunity for All: We foster an inclusive learning environment that offers fair chances and equal access to career advancement for everyone. Empowering Futures. Advancing Technology. Elevating Careers.\u200b \u200b Let InfoTekGuide be your bridge to a brighter, tech-driven future. bottom of page",
+      "url": "https://www.infotekguide.net/about-us",
+      "tags": [
+        "about",
+        "about us",
+        "who we are",
+        "mission",
+        "company"
+      ]
+    }
+  },
+  {
+    "source": "contact.json",
+    "data": {
+      "title": "Contact",
+      "content": "Contact Us | InfoTekGuide Training in Schaumburg, IL top of page Skip to Main Content Contact us Let us know your questions, suggestions and concerns by filling out the contact form below. Address: 951 N Plum Grove Rd, Suite B, Schaumburg IL 60173 Email: info@InfoTekGuide.com Tel: 847-350-9034 bottom of page",
+      "url": "https://www.infotekguide.net/contact",
+      "tags": [
+        "contact",
+        "contact us",
+        "phone",
+        "email",
+        "address"
+      ]
+    }
+  },
+  {
+    "source": "faq.json",
+    "data": {
+      "title": "Faq",
+      "content": "Frequently Asked Questions (FAQ) | InfoTekGuide Training top of page Skip to Main Content Frequently Asked Questions \u200b 01 How should I contact Training Provider? Click on contact us page and provide your questions/comments/feedback. Our staff will review your queries and provide your response in one working days. 02 Do you offer online or in class training?. We provide online as well as in class training. We prefer local students should attend in class training but for remote/virtual students we offer online training and video recording sessions. 03 Will I get a certification after completing training? Yes, those students who complete the course and pass the final exam will receive training certification. 04 Do I need to pay tuition fees before the class?. No, our fees can be paid in installments. 05 Do you support for job placement? Yes, we have dedicated staff members who will work with you to prepare resume , support you in job placement and interview preparation. bottom of page",
+      "url": "https://www.infotekguide.net/faq",
+      "tags": [
+        "faq",
+        "frequently asked",
+        "questions",
+        "help"
+      ]
+    }
+  },
+  {
+    "source": "home.json",
+    "data": {
+      "title": "Home",
+      "content": "InfotekGuide (infotekguide.net) is an IT training and staffing company based in Schaumburg, IL. We offer professional training courses in Python, Java, DevOps, Azure, Business Analysis, Scrum, Data Analytics, QA Testing, Digital Marketing, QuickBooks, and more. Classes are available online, in-person, and hybrid. We also provide job assistance, staffing support, corporate training, and career consulting services. InfotekGuide helps students and professionals gain in-demand IT skills and advance their careers.",
+      "url": "https://www.infotekguide.net",
+      "tags": [
+        "home",
+        "welcome",
+        "overview",
+        "infotekguide",
+        "infotek",
+        "it training",
+        "technology training",
+        "what is infotekguide"
+      ]
+    }
+  },
+  {
+    "source": "services.json",
+    "data": {
+      "title": "Services",
+      "content": "InfotekGuide offers the following training courses and programs:\n\nPROGRAMMING: Python, Java, Java Web Development, Front-End Web Development, Mobile Web Development, ASP.NET/MVC, SQL Web Developer, R Programming, Youth Computer Programming.\n\nDATA & AI: Agentic AI & Prompt Engineering, Claude AI for Business, Databricks & AI/ML, Data Architect & Analytics, Database/Tableau/PowerBI, MongoDB.\n\nCLOUD & DEVOPS: DevOps, Azure DevOps & CI/CD Pipeline, Terraform, Docker, Linux Administration, Site Reliability Engineering (SRE), AWS & Azure Cloud Certification.\n\nBUSINESS & QA: Business Analysis, Business Analyst, Project Management, Scrum Master Certification, Scaled Agile Framework (SAFe), Six Sigma, Quality Assurance Testing, UFT Test Automation, Web Service Testing, QuickBooks, Digital Marketing, Office Administration, CompTIA.\n\nCAREER SUPPORT: Job Assistance & Staffing, Interview Prep, Instructor Jobs, Career Path, Refer & Earn.\n\nClasses available online, in-person, and hybrid in Schaumburg, IL.",
+      "url": "https://www.infotekguide.net/services",
+      "tags": [
+        "services",
+        "what we offer",
+        "offerings",
+        "training",
+        "all courses",
+        "all training",
+        "courses available",
+        "it courses"
+      ]
+    }
+  },
+  {
+    "source": "clients.json",
+    "data": {
+      "title": "Clients",
+      "content": "Our Clients & Success Stories | InfoTekGuide Partnerships top of page Skip to Main Content Our Clients We provide training & staffing solution services to our global clients and increase their competitiveness by training employees and acquire new talents. Our key customers are: 11 9 10 7 8 1 3 4 5 6 bottom of page",
+      "url": "https://www.infotekguide.net/clients",
+      "tags": [
+        "clients",
+        "customers",
+        "testimonials",
+        "portfolio"
+      ]
+    }
+  },
+  {
+    "source": "disclaimer.json",
+    "data": {
+      "title": "Disclaimer",
+      "content": "Official Disclaimer & Terms of Use | InfoTekGuide top of page Skip to Main Content Disclaimer \ud83d\udccc Legal Disclaimer All information published on the InfoTekGuide website is subject to change without notice. InfoTekGuide is not responsible for errors, omissions, or damage resulting from access to or use of the information provided on this website. While we strive for accuracy, users are encouraged to independently verify information before relying on it. We are not responsible for the content, policies, or functionality of third-party websites linked to our site. Opinions, comments, and statements made by users, instructors, or contributors are their own and do not necessarily reflect the views of InfoTekGuide. \ud83d\udccc Trademark & Affiliation Disclaimer InfoTekGuide is an independent training provider. We are not affiliated with, endorsed by, or sponsored by any technology vendors unless explicitly stated. All trademarks, service marks, logos, and brand names are the property of their respective owners. Vendor names are used strictly for descriptive and educational purposes only. We do not claim ownership of any third-party trademarks. We do not imply official partnerships, accreditation, or certification authority unless formally authorized. \ud83d\udccc Educational Purpose Statement All training materials provided by InfoTekGuide are independently developed. References to certification names, vendor technologies, or products are for educational preparation purposes only. InfoTekGuide does not provide official certification exams. We do not distribute copyrighted exam questions, exam dumps, or proprietary testing materials. \ud83d\udd10 Privacy Policy Last Updated: 2/24/2026 InfoTekGuide values your privacy. This policy explains how we collect, use, and protect your information. Information We Collect We may collect information you voluntarily provide, including: Name Email address Phone number Mailing address Course registration details We may also collect: IP address Browser type and device information Website usage and interaction data Cookies and similar tracking technologies You may manage cookie preferences through your browser settings. How We Use Your Information We may use your information to: Provide and manage training programs and services Send course updates and relevant communications Improve website functionality and user experience Responding to inquiries and support requests Analyze website traffic and performance Disclosure of Information We may share information with: Trusted service providers who help operate our website and services Legal authorities when required by law Business partners in the event of merger, acquisition, or asset transfer We do not sell personal information. Data Security We implement reasonable technical and organizational safeguards to protect personal information. While we take appropriate precautions, no online system is completely secure. Your Rights & Choices You may: Request access to your personal information Request corrections or updates Opt out of marketing communications at any time Children\u2019s Privacy This website is not intended for individuals under the age of 17. We do not knowingly collect personal information from minors. Changes to This Policy This policy may be updated periodically. Updates will be reflected by revising the \u201cLast Updated\u201d date above. Contact Us If you have questions regarding this policy, please contact: \u200b \ud83d\udce7 info@infotekguide.com \u200b bottom of page",
+      "url": "https://www.infotekguide.net/disclaimer",
+      "tags": [
+        "disclaimer",
+        "legal",
+        "liability"
+      ]
+    }
+  },
+  {
+    "source": "refund-policy.json",
+    "data": {
+      "title": "Refund-Policy",
+      "content": "InfoTekGuide Refund Policy: Our Commitment to You top of page Skip to Main Content Refund / Cancellation Policy Infotekguide cancellation and refund policy has been constructed to balance students\u2019 occasional need to change their education plans with the institution\u2019s financial investment in reserving a seat for that student in a classroom. Students should be aware that timely notice of cancellation or withdrawal is essential to securing the maximum refund. Students must take care of notifying the institution as soon as possible regarding their intention either to cancel their enrollment contract or withdraw from the institution. \u200b Cancellation Policy Rejection of Applicant: If an applicant is rejected for enrollment by an institution, a full refund of all monies paid to the applicant. Program Cancellation: If an institution cancels a program after a student\u2019s enrollment, the institution refunds all monies paid by the student. Cancellation Prior to the Start of Class or No Show: If an applicant accepted by the institution cancels prior to the start of scheduled classes or never attends class (no-show), the institution refunds all monies paid. Cancellation After the Start of Class (Optional Student Trial Period): At Infotekguide we consider a withdrawal as a cancellation or no-show (for example, within the first week of the program) provided this process is fully delineated in writing as part of the refund policy and provided to all students at or before enrollment. A student who is considered a cancellation or no-show under such a policy has all charges refunded and all payments returned to the individual or the applicable funding source. \u200b Withdrawal or Termination after the Start of Class and after the Cancellation Period Refund amounts are based on a student\u2019s last date of attendance (LDA). When determining the number of weeks completed by the student, we consider a partial week the same as if a whole week were completed, provided the student was present at least one day during the scheduled week. During the first week of classes, tuition charges withheld do not exceed 10 percent (10%) of the stated tuition up to a maximum of $1,000. After the first week and through fifty percent (50%) of the period of financial obligation, tuition charges retained do not exceed a pro rata portion of tuition for the training period completed, plus ten percent (10%) of the unearned tuition for the period of training that was not completed, up to a maximum of $1,000. (See example.). After fifty percent (50%) of the period of financial obligation is completed by the student, the institution retains the full tuition for that period. When calculating a refund, the percentage of tuition retained by the institution is based on the portion of the program the student was attending through his or her last date of attendance when the student dropped, not the tuition charged for the entire program listed on the enrollment agreement. \u200b Refund Due Dates: If an applicant never attends class (no-show) or cancels the contract prior to the class start date, all refunds due must be made within forty-five (45) calendar days of the first scheduled day of class or the date of cancellation, whichever is earlier. For an enrolled student, the refund due must be calculated using the last date of attendance (LDA) and be paid within forty-five (45) calendar days from the documented date of determination (DOD). The date of determination is the date the student gives written or verbal notice of withdrawal to the institution or the date the institution terminates the student, by applying the institution\u2019s attendance, conduct, or Satisfactory Academic Progress policy. If a student provides advanced notice of withdrawal such that the 45-day window refund processing ends before the last date of attendance, the refund must be paid within forty-five (45) calendar days from the last date of attendance. \u200b Refund Computation Example The student enrolled in a 24-week program, starting on January 9th and scheduled to be completed on June 23rd. The total tuition is $8,000. The last date of attendance (LDA) for the student is March 3rd. The date of determination is March 8th. \u200b Number of weeks student attended /Number of weeks financially obligated = 8 Weeks /24 \ud835\udc4a\ud835\udc52\ud835\udc52\ud835\udc58\ud835\udc60 = 33.3% \u200b Pro rata portion completed based on 8 weeks = 33.3% 33.3% of $8,000 tuition = $2,667 (earned tuition) 10% of unearned tuition ($8000-$2,667 = $5,333 unearned) = $ 533.3 Owed to institution = $3,200 Student payment = $8,000 Refunded to student by April 22nd = $4,800 \u200b Charges Other Than Tuition: All extra costs, such as books, supplies, equipment, certification, and any similar charges not included in the tuition price, are clearly stated in the enrollment agreement. Charges that are non-refundable are those materials that are distributed and attributable to the portion of the program attended by the student. \u200b Definitions: Cancellation: A student who never attends classes at the institution after enrolling and informs the institution, except as noted in the section entitled \u201cCancellation After the Start of Class (Optional Student Trial Period).\u201d Cancellation Period: From enrollment to before the first instruction class start date. No Show: A student who never attends class at the institution after enrolling and does not inform the institution. Withdrawal: A student who attends at least one class at the institution but does not complete his/her program. Termination: A type of withdrawal initiated by the institution due to failure to meet one or more institutional policies. Period of Financial Obligation: The portion of the program for which the student is legally obligated to pay, which may be less than the full program and may not, under any circumstances, exceed a period of 12 months. Last Date of Attendance (LDA): The final date the student attends class. Date of Determination (DOD): The date the student notifies the school of his or her withdrawal, or the date the institution terminates or administratively withdraws the student. Note: Our goal is to ensure the students are trained and are competitive in the job market. bottom of page",
+      "url": "https://www.infotekguide.net/refund-policy",
+      "tags": [
+        "refund",
+        "refund policy",
+        "cancellation",
+        "money back"
+      ]
+    }
+  },
+  {
+    "source": "why-infotekguide.json",
+    "data": {
+      "title": "Why InfotekGuide",
+      "content": "Why choose InfotekGuide? InfotekGuide is a trusted IT training and staffing company in Schaumburg, IL. We offer expert-led courses in Python, Java, DevOps, Azure, Business Analysis, Scrum, Data Analytics, QA, and more. Our instructors are industry professionals with real-world experience. We provide flexible online, in-person, and hybrid learning options with small class sizes for personalized attention. InfotekGuide also offers job placement assistance, resume support, interview coaching, and corporate training. Students gain practical, job-ready skills with certifications recognized by employers.",
+      "url": "https://www.infotekguide.net/why-infotekguide",
+      "tags": [
+        "why infotekguide",
+        "why us",
+        "benefits",
+        "choose us",
+        "guide",
+        "infotekguide",
+        "infotek",
+        "about infotekguide"
+      ]
+    }
+  }
+]

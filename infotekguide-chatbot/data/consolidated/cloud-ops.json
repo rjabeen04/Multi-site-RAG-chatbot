@@ -1,0 +1,97 @@
+[
+  {
+    "source": "devops.json",
+    "data": {
+      "title": "Devops",
+      "content": "InfoTekGuide|DevOps top of page Skip to Main Content Enroll and Pay DevOps \u200b Course Duration: 32 hours Course Description: DevOps integrates developers and operation teams to improve collaboration and productivity by automation infrastructure, automation workflows and continuously application performance. DevOps helps you in delivering the best user experience possible and benefits your company by increasing the frequency of deployments of your software and services. DevOps helps to improve performance and quickly release of application. As rapid delivery of software has become a strategic business asset, progressive IT organizations are pursuing a DevOps culture, where development and operations teams, systems, and tools work in lockstep. By aligning goals and sharing tools and strategies, you can improve velocity and code quality, allowing you to innovate faster. \u200b Course Prerequisite: Basic understanding of linux/unix system concepts is preferred Familiarity with Command Line Interface (CLI) Familiarity with a Text Editor Experience with managing systems/applications/infrastructure or with deployments/automation \u200b Course Content: What is DevOps? Understand the need for DevOps and the problems it resolves. Understand the Continuous Integration and Deployment (CI/CD) Learn about the common Infrastructure Servers, Scalability and Availability Implement Automated Installations and Deployments Understand Performance and basic Security for Infrastructure Implement Virtualization Concepts Understand the need and concepts of Monitoring and Logging Linux Commands Shell Programming Python Programming Learn various DevOps tools Chef, Puppet, Jenkins, Nagios, Docker, Kubernetes, GIT, etc ITSM (IT Service Management) Agile Scrum Project Management What is DevOps? Authentication, Authorization \u2013 Windows Active Directory or SSO EC2 Cloud computation Micro Services with Containers Network Architecture Design Security Architecture \u200b 1/12 Who should take this course? This course is a foundation to anyone who aspires to become a DevOps Engineer, a Service Engineer in the field of Enterprise Infrastructures. The following professionals are the key beneficiaries of this course: DevOps Engineer Build and Release Engineer, AppOps Engineer, Site Reliability Engineer System Administrator Operations Engineer Automation Engineer Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/devops",
+      "tags": [
+        "devops",
+        "dev ops",
+        "ci cd",
+        "pipeline"
+      ]
+    }
+  },
+  {
+    "source": "azuredevopsci-cdpipeline.json",
+    "data": {
+      "title": "Azuredevopsci-Cdpipeline",
+      "content": "Azure DevOps CI/CD Pipeline top of page Skip to Main Content Azure DevOps CI/CD Pipeline Enroll and Pay Summary: This course covers the fundamentals of DevOps and Azure DevOps, focusing on CI/CD principles and practices. Learners will gain hands-on experience with Azure DevOps tools for building CI/CD pipelines. Key topics include branching strategies, pipeline security, and monitoring. Integration with third-party tools and best practices for scalability are also explored. The capstone project allows participants to apply their skills to a real-world application. \u200b Course Specifics: \u200b Module 1: Introduction to DevOps and Azure DevOps 1.1 What is DevOps? Principles and practices of DevOps Benefits of DevOps in software development 1.2 Overview of Azure DevOps Services and tools in Azure DevOps Key concepts: Organizations, Projects, and Repositories 1.3 Setting up Azure DevOps Creating an account and organization Introduction to Azure DevOps user interface Module 2: Understanding CI/CD Basics 2.1 What is CI/CD? Continuous Integration vs. Continuous Deployment Benefits and challenges of CI/CD 2.2 CI/CD Architecture in Azure DevOps Pipelines, stages, jobs, and tasks Artifacts and dependencies Module 3: Building a CI Pipeline 3.1 Setting up Repositories in Azure DevOps Using Git in Azure Repos Branching and merging strategies 3.2 Creating a CI Pipeline YAML vs. Classic Pipelines Writing your first pipeline in YAML Running and debugging pipelines 3.3 Unit Testing in CI Integrating automated testing frameworks Viewing test results in the pipeline Module 4: Creating a CD Pipeline 4.1 Understanding Continuous Deployment Release pipelines and deployment stages Deployment strategies: Blue-green, Canary, Rolling 4.2 Building a CD Pipeline Configuring environments and approvals Pre- and post-deployment validations 4.3 Deploying to Azure Services Deploying to Azure App Service Deploying to Azure Kubernetes Service (AKS) Module 5: Advanced CI/CD Topics 5.1 Branching and Release Strategies GitFlow, Trunk-based development, Feature branching 5.2 Securing Pipelines Managing secrets using Azure Key Vault Role-based access control in Azure Pipelines 5.3 Monitoring and Troubleshooting Pipeline analytics and logs Debugging failed builds and deployments Module 6: Integrations and Best Practices 6.1 Integrating with Third-Party Tools GitHub, Jenkins, and other DevOps tools Using Azure DevOps extensions 6.2 Best Practices for CI/CD Optimizing pipeline performance Ensuring pipeline reliability and scalability Module 7: Capstone Project 7.1 Designing a CI/CD Pipeline for a Real-World Application Choose a project: Web app, Microservices, etc. Implement CI/CD pipelines using Azure DevOps 7.2 Presentation and Feedback Deploy the application Share learnings and improvements \u200b 1/1 bottom of page",
+      "url": "https://www.infotekguide.net/azuredevopsci-cdpipeline",
+      "tags": [
+        "azure devops",
+        "azure",
+        "ci cd",
+        "pipeline"
+      ]
+    }
+  },
+  {
+    "source": "product-page_cloud-combo-aws-and-azure-cloud-certification.json",
+    "data": {
+      "title": "Product-Page Cloud-Combo-Aws-And-Azure-Cloud-Certification",
+      "content": "Cyber Security Cloud Combo [AWS +Azure +Linux + Cyber +Terraform ] | infotekguide top of page Skip to Main Content x Live Mute 00:00 04:48 Hours: ~100 hours Classes: 2 times/week Duration: 4 to 6 months Description: The Cloud Combo course is designed for DevOps / Architect / System Admin / Project Manager / Developer who wants to learn the Azure and AWS cloud services and pursue the certification path. Course Content: FLYER AWS Architect (24 hrs) Azure Architect (24 hrs) Cyber Security (24 hrs) Linux Administration (24 hrs) Agile Scrum Overview (8 hrs) Terraform (12 hrs) Python (24 hrs) Prompt Engineering [12 hrs] Oracle Database [24 hrs] ** Each module includes project work and a certificate Include: Resume preparation Interview preparation Career Coaching Sessions: - LinkedIn profile review and suggestions - 1 video interview and feedback session - Career coaching and clarification - Sample resumes templates - Job reference and background check support Features: - Customized course content - Online and in-person live instructor classes - Class re-take option - Live streaming for the remote students - Video recording capability to catch up the missed class - Hands-on labs and projects - Mock certification tests - Real case studies for the real project experience - Professional instructors who bring real life experiences in the classroom - Interview preparation support - Internship and staffing support For more info, call us at 847.350.9034 Cyber Security Cloud Combo [AWS +Azure +Linux + Cyber +Terraform ] $4,500.00 Regular Price $4,300.00 Sale Price Enroll and Pay bottom of page",
+      "url": "https://www.infotekguide.net/product-page/cloud-combo-aws-and-azure-cloud-certification",
+      "tags": [
+        "aws",
+        "azure",
+        "cloud",
+        "cloud certification",
+        "cloud combo"
+      ]
+    }
+  },
+  {
+    "source": "terraform.json",
+    "data": {
+      "title": "Terraform",
+      "content": "Terraform top of page Skip to Main Content Terraform Enroll and Pay Summary: In this course, Terraform - Getting Started, you'll learn foundational knowledge of Hashicorp's Terraform software, a tool-set for infrastructure automation. First, you'll discover how to create and update a basic configuration. Next, you'll explore how to use provisioners, functions, and providers to expand your deployment. Finally, you'll learn how to leverage abstraction and improve code reuse with variables, state files, and modules. Course Specifics: \u200b Module 1: Introduction to Infrastructure as Code (IaC) and Terraform Basics Overview of Infrastructure as Code (IaC) Understanding the need for IaC tools Introduction to Terraform Installing Terraform and setting up the environment Creating and managing simple Terraform configurations Terraform CLI commands and basic usage \u200b Module 2: Terraform Configuration Language (HCL) Understanding HashiCorp Configuration Language (HCL) Declaring resources using HCL Variables, data types, and expressions in HCL Managing configurations with modules Best practices for writing reusable Terraform code \u200b Module 3: Working with Providers and Resources Exploring Terraform providers Defining provider configurations Managing various cloud providers (AWS, Azure, GCP) Creating and managing resources using Terraform Resource dependencies and their management \u200b Module 4: Terraform State and Workspaces Understanding Terraform state files State management and locking Remote state storage options Implementing Terraform workspaces for environment separation \u200b Module 5: Terraform Modules and Versioning Creating and using Terraform modules Module structure and best practices Module versioning and dependency management Using modules from the Terraform Registry \u200b Module 6: Terraform Automation and CI/CD Integration Introduction to continuous integration and continuous deployment (CI/CD) Automating Terraform workflows with GitLab, GitHub Actions, or Jenkins Implementing Infrastructure as Code pipeline Testing Terraform configurations \u200b Module 7: Advanced Terraform Concepts Advanced variable usage and interpolation Dynamic configurations and meta-arguments Managing complex infrastructures with Terraform Handling Terraform state with large-scale deployments Terraform security best practices and considerations \u200b Module 8: Terraform in Production Deploying Terraform configurations in production environments Infrastructure deployment strategies Monitoring and managing Terraform-managed infrastructure Troubleshooting common issues and debugging Terraform configurations \u200b Module 9: Terraform and Other Tools Integration Integrating Terraform with configuration management tools (Ansible, Chef, Puppet) Using Terraform with containerization platforms (Docker, Kubernetes) Leveraging Terraform with other IaC tools (Packer, Vault) \u200b Module 10: Real-world Use Cases and Best Practices Case studies and real-world examples of Terraform implementations Best practices for maintaining and evolving Terraform code Optimizing Terraform for cost-efficiency and performance Discussion on industry trends and future developments in Terraform 1/2 bottom of page",
+      "url": "https://www.infotekguide.net/terraform",
+      "tags": [
+        "terraform",
+        "infrastructure as code",
+        "iac"
+      ]
+    }
+  },
+  {
+    "source": "docker.json",
+    "data": {
+      "title": "Docker",
+      "content": "Docker top of page Skip to Main Content Docker Administration Enroll and Pay Summary: Docker is an exciting technology for developing enterprise applications. This course is a hands-on experience for developing and deploying apps as Docker containers Course Specifics: \u200b \u200b Container architecture vs VM architecture Docker basics Docker commands Running Docker containers Publishing Docker images to Docker Hub Create your own docker images Using Docker Compose to run Docker containers Use Docker Swarm for scaling Apps Docker volumes Docker Networking Basics Docker Security Introduction to Swarm Mode Introduction to Kubernetes Using Docker container for integration tests Integrating Docker with CI AWS ECS Integration Hands-on Labs Project work Docker Docker Services Docker Kubernetes Docker 1/13 bottom of page",
+      "url": "https://www.infotekguide.net/docker",
+      "tags": [
+        "docker",
+        "containers",
+        "containerization"
+      ]
+    }
+  },
+  {
+    "source": "linux-administration.json",
+    "data": {
+      "title": "Linux-Administration",
+      "content": "InfoTekGuide|Linux Administration top of page Skip to Main Content Linux Administration Enroll and Pay Prerequisite: Student should have basic understanding of Computer System. Course overview: Linux administration course teaches students how to install, configure and maintain a Linux system in a networked environment. Students will learn to perform basic administrative tasks such as adding and managing users, creating and maintaining file systems, developing and implementing a security policy, and performing software installation and package management, course also includes installing and supporting SSH, NFS, Samba, DNS, DHCP, and the Apache Web server. Course Content: \u2022 Linux System Administration Installing a Linux operating system and configuring peripherals Performing and modifying startup and shutdown processes Setting up and maintaining basic networking Populating the system with users and groups Setting specific file permissions on directories and regular files Performing maintenance on file systems Managing running processes Automating daily tasks Performing backups and restoration of files Troubleshooting system problems Analyzing and taking measures to increase system performance Working with the X Windows interface Configuring networked file systems Deploying a working Apache Web server configuration Securing Servers Process optimization Sharing files with a Windows SMB protocol Configuring DHCP services Configuring DNS services Implementing security measures Python Programming Shell Programming EC2 cloud Instance management Special notes : On-site training is also available for customers who prefer to bring a INFOTEKGUIDE Instructor to their own facilities. For additional information about on-site classes, including facility requirements, contact INFOTEKGUIDE Theory, Labs, and Reference Materials: \u200b Linux Shell Scripting Linux Adminstration Network Security Linux Shell Scripting 1/7 Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/linux-administration",
+      "tags": [
+        "linux",
+        "linux admin",
+        "linux administration"
+      ]
+    }
+  },
+  {
+    "source": "site-relibility-engineering.json",
+    "data": {
+      "title": "Site-Relibility-Engineering",
+      "content": "InfoTekGuide|Digital Marketing top of page Skip to Main Content SRE- Site Reliability Engineering Enroll and Pay Time: 24 hours \u200b \u200b Course Overview: \u200b Students in this course will explore Creating scalable and highly reliable software systems are the cornerstone for any agile organization\u2019s success. This course and subsequent certification helps participants imbibe the best practices that will help in successfully, reliably and economically, scale critical services. \u200b \u200b Course Content: \u200b The inter-relationship of SRE with DevOps and other popular frameworks The underlying principles behind SRE Service Level Objectives (SLO\u2019s) and their user focus Service Level Indicators (SLI\u2019s) and the modern monitoring landscape Error budgets and the associated error budget policies Toil and its effect on an organization\u2019s productivity Some practical steps that can help to eliminate toil Observability is something to indicate the health of a service SRE tools, automation techniques, and the importance of security Anti-fragility, our approach to failure and failure testing The organizational impact that introducing SRE brings Who should go for this course? \u200b Anyone starting or leading a move towards increased reliability Anyone interested in modern IT leadership and organizational change approaches Business Managers Business Stakeholders Change Agents Consultants DevOps Practitioners IT Directors IT Managers IT Team Leaders Product Owners Scrum Masters Software Engineers Site Reliability Engineers System Integrators Tool Providers Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/site-relibility-engineering",
+      "tags": [
+        "sre",
+        "site reliability",
+        "reliability engineering"
+      ]
+    }
+  }
+]

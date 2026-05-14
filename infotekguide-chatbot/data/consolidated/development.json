@@ -1,0 +1,154 @@
+[
+  {
+    "source": "python.json",
+    "data": {
+      "title": "Python",
+      "content": "InfoTekGuide|Python Programing top of page Skip to Main Content Python Programming Module I and II Enroll and Pay \u200b Prerequisite: \u200b Computer experience is preferred. \u200b Course overview: \u200b Students can combine modules to get a combo discount. Module 1 and Module 2 - are two different courses and each module cost separately . \u200b Module I - This course aims to teach everyone the basics of programming computers using Python. We cover the basics of how one constructs a program from a series of simple instructions in Python. \u200b Module II - Once a student completes this course, they will be ready to take more advanced programming courses for IOT and Data Analytics. \u200b Course Content: \u200b Module I - Python Programming ( 24 Hrs) Why to learn Python Program? Installing and Using Python Variables and Expressions Array Types Dictionaries and Sets Loops and Iteration For Loop\u200b While Loop String operations Control Statements IF statement\u200b Multiple IF Functions File operations Errors and Exception Handling Object Oriented Programming Modules and Packages Regular Expressions The Python Environment Project work \u200b Module II - Advanced Python Programming: (24 Hrs) \u200b Section 1 - Functional Programming Lambdas List Comprehensions Set and Dictionary Comprehensions Closures and Decorators Generators and Coroutines Generator Expressions Declarative Programming Section 2 - Systems Programming File Descriptors Reading and Writing Files Files and Directories File Locking Section 3 - Classes and Objects New Style Classes Inheritance and Mixins Properties and Slots Static and Class Methods Abstract Base Classes Method Overriding Attributes and Functors \u200b \u200b Who should go for this course? Programmer, Database Developer, Designer and Architect. Special notes: Certification preparation Project work Hands-on labs Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work 1/3 Section 4 - Persistence and Databases Shelve and Pickle SQL Relational Databases Connection, Cursor, Row Objects Create, Read, Update, Delete Error Handling Query Results and Metadata Create and Aggregate Functions Exporting and Importing Transactions and Rollbacks Database Objects \u200b Section 5 - Network Programming Sockets and Addresses Establishing Connections TCP Clients and Servers UDP Clients and Servers UDS Clients and Servers Network Objects SocketServers Secure Sockets Layer Section 6 - Web Programming JSON and XML Using XML-RPC Rest Interfaces WSGI and HTML Flask Framework Controller Functions Templates and Forms Database ORMs \u200b \u200b + Project Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/python",
+      "tags": [
+        "python",
+        "python training",
+        "python programming"
+      ]
+    }
+  },
+  {
+    "source": "java-c-c-programming.json",
+    "data": {
+      "title": "Java-C-C-Programming",
+      "content": "InfoTekGuide|Java C# C++ Programming top of page Skip to Main Content Java Programming Enroll and Pay Prerequisite: Prior Project Management Education or Experience is required. Course overview: In this course, will cover both core and advanced Java concepts like Database connectivity, Threads, Exception Handling, Collections, JSP, Servlets, XML Handling etc. We will also learn various Java frameworks like Hibernate and Spring. Course Content: Module 1: Core Java [40 Hrs] Introduction to Programming Variable, Data Types Complex Data Types Conditional Statement (IF, Switch) Loops (For, While, Do While) Array File I/O Java Util UML [Unified Modeling Language] OOP Concepts [Object Oriented Programming] JDBC [Java Database Connection] Exceptions Thread Module 2: Java Web Development [40 Hrs] N-Tier Architecture Java Server Pages [JSP] Develop web applications and JSP pages. Java Servlet Tag Library Request | Page | Session |Application | Exception objects Write a code in JDBC to communicate with Database. Interact with the database using JPA/Hibernate framework. Write a code in JMS to communicate with Messaging Server. Implement SOA using web services. Implement REST using web services. Introduction to Spring Framework Module 3: Java Spring/Struts Framework [40 Hrs] Introduction to Spring Framework DI [Dependency Injection] Spring MVC Spring JDBC template Spring JPA [Hibernate Template] Spring RabbitMQ Template Spring REST services Introduction to Spring boot framework Introduction to Spring Data framework Introduction to Spring Cloud framework Who should go for this course ? This course is designed for professionals aspiring to become Java Developers. Programmers, Web Developers, Web Designers, Programming Hobbyists, Database Administrators, Youngsters who want to kick start their career are the key beneficiaries of this course. Special notes: Exam simulation + Quizzes will be provided UML OOP(Class Relationships) Java Programming UML 1/5 Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/java-c-c-programming",
+      "tags": [
+        "java",
+        "c++",
+        "c programming",
+        "java training"
+      ]
+    }
+  },
+  {
+    "source": "javawebdevelopment.json",
+    "data": {
+      "title": "Javawebdevelopment",
+      "content": "Java Web Development top of page Skip to Main Content Java Web Development Enroll and Pay Summary: The \"Java Web Development\" course is a comprehensive program designed to equip participants with the essential skills and knowledge required to develop robust web applications using Java Spring framework, Angular, and React. Throughout this course, students will dive into backend development with Java Spring, explore frontend development using Angular, and conclude with a deep dive into React for building interactive user interfaces. \u200b Course Specifics: \u200b Week 1: Introduction to Java Spring Overview of Java Spring Framework Setting up a development environment (IDE, JDK, Spring Boot) Dependency Injection and IoC (Inversion of Control) \u200b Week 2: Spring MVC Understanding Model-View-Controller Architecture in Spring Creating controllers and handling requests Working with views and templates \u200b Week 3: Data Access with Spring JDBC Template and ORM with Spring Data JPA Configuring databases and performing CRUD operations Transactions and error handling \u200b Week 4: Spring Security and RESTful APIs Implementing security features with Spring Security Creating RESTful APIs using Spring Authentication and authorization \u200b Week 5: Introduction to Angular Basics of Angular framework Setting up the Angular development environment Components, Modules, and Templates \u200b Week 6: Advanced Angular Concepts Services and Dependency Injection Routing and Navigation Forms and form validation \u200b Week 7: Interacting with Backend and Deployment Making HTTP requests and handling responses Integration of Angular frontend with Java Spring backend Deploying Angular applications \u200b Week 8: Getting Started with React Introduction to React framework. Components and JSX State and Props \u200b Week 9: Advanced React Concepts Handling events and forms in React. React Router for navigation. State management with Context API or Redux \u200b 1/3 bottom of page",
+      "url": "https://www.infotekguide.net/javawebdevelopment",
+      "tags": [
+        "java web",
+        "java web development",
+        "web development"
+      ]
+    }
+  },
+  {
+    "source": "front-end-web-development.json",
+    "data": {
+      "title": "Front-End-Web-Development",
+      "content": "InfoTekGuide|Front End Web Development top of page Skip to Main Content Web Development and Digital Marketing Prerequisite: Student should have basic understanding of Computer System. Course overview: Front-end Web Development training will help to create new career growth opportunities for job seekers i.e. growth in entirely new categories of companies. HTML5 CSS3 JavaScript Developer training is targeted towards those who want to get understanding and hands-on experience of modern web development. The course is designed for people who don\u2019t have any web development knowledge, but also in a way where individuals with previous experience will enjoy and benefit of it. You will get a real project experience working with Web Development software learning to make use of using HTML, CSS, JavaScript, AngularJS and AJAX Course Content: \u200b Introduction to Web Technology Web Server [ Apache] App Server [Tomcat, JBoss, Weblogic, Websphere] Wix Wordpress SEO Digital Marketing HTML5 Getting Started with HTML5 Document Structure Roles SVG Input forms CSS3 Adding CSS Media types Properties Document Styling Animations JavaScript/Angular JS Adding JavaSript Libraries Manipulating Canvas Creating Objects and Methods Using Local Storage Regular Expressions Events\u2019 handling PHP/Java Programming Syntax Scripting Tags Loops Conditional blocks Web Objects MySQL/Oracle Create Database Create Tables SQL Query Select/Insert/Update/Delete Index Data Export/Import to/from CSV Application Servers: IIS/Apache/Tomcat/JBOSS/Weblogic/Websphere Project Management - Introduction Agile Scrum Project Theory topics are complemented by hands-on LAB Theory, Labs, and Reference Materials Agile Scrum ERD Digital Marketing Agile Scrum 1/10 Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/front-end-web-development",
+      "tags": [
+        "front end",
+        "frontend",
+        "html",
+        "css",
+        "web development"
+      ]
+    }
+  },
+  {
+    "source": "mobile-web-development.json",
+    "data": {
+      "title": "Mobile-Web-Development",
+      "content": "InfoTekGuide|Mobile Web Development top of page Skip to Main Content Mobile Web Development Enroll and Pay Prerequisite: Basic programming knowledge is preferred. \u200b Course Overview: Learn to develop your own apps for your Android device. Let us introduce you to Android app programming by giving you a solid foundation so you can imagine, design, create and deploy your own apps onto the Google Play Store. This class will cover the major Android topics such as Views, Activities, Intents, Broadcast Receivers, and Content Providers. It will also cover Location-based services, Sensors and App Deployment. Course Content: Java Programming Introducing Android Studio Building a User Interface User Interaction The Application Life cycle Multiple Activities List Views & Remote Data Sources Storage Menus and Dialogs Build REST Web Servies Web Service and Database Integration Publishing Your App Validate Application Who should go for this course? Programmer, Designer and Architect. Special notes: Certification preparation Project work Hands-on labs 1/4 Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/mobile-web-development",
+      "tags": [
+        "mobile",
+        "mobile development",
+        "mobile web",
+        "app development"
+      ]
+    }
+  },
+  {
+    "source": "aspmvc.json",
+    "data": {
+      "title": "Aspmvc",
+      "content": "InfoTekGuide|ASP.NETMVC top of page Skip to Main Content ASP.NET MVC Enroll and Pay Course Duration: 40 Hours Prerequisite: Basic computer skill and programming experience is preferred Course overview: This course is designed for students, who want to learn Web Development using C# or .NET framework. ASP.NET MVC 5 training class teaches attendees all the skills necessary for designing and building an effective ASP.NET MVC 5 application. Students will go through many hands-on labs to understand the core concepts: Model, View and Controller, MicroService Architecture and Development using .NET core will prepare students for cloud development. At the end of the course, students will go through project work, which will prepare students for the real job. \u200b Course Content: ASP.NET MVC 5.0 Introduction Overview and use cases of MVC architectural style Overview and history of Microsoft ASP.NET platform Key differences between Web Forms and MVC Setting up the environment Lab ASP.NET MVC Architecture MVC Design Pattern Key components and their responsibilities Separation of concerns Advantages of MVC-based design & challenges Getting up and running quickly The lifecycle of ASP.NET MVC 5 Application Extensibility Lab \u200b\u200b Who should go for this course? Developers, Front-end Developers, Managers. Special notes: Project work Hands-on labs Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work 1/4 Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/aspmvc",
+      "tags": [
+        "asp",
+        "asp.net",
+        "mvc",
+        ".net",
+        "dotnet"
+      ]
+    }
+  },
+  {
+    "source": "programming-training.json",
+    "data": {
+      "title": "Programming-Training",
+      "content": "Java, Python & SQL Programming Training | InfoTekGuide top of page Skip to Main Content Programming Training Programming skill is essential for your career success. We provide a wide range of training that can prepare you for the job. Our custom training content and tools/technology training coverage will make you an effective leader and provide a competitive advantage. We focus on hands-on labs and real project work in classroom. \u200b \u200b Java Programming Spring Framework ASP.NET Micro Service Architecture Python R Programming C# programming BIG DATA (Hadoop) AngularJS 4 NodeJS Mobile Web Development Front End Web Development JavaScript Programming in C Software Programming (Combo) Anchor 1 bottom of page",
+      "url": "https://www.infotekguide.net/programming-training",
+      "tags": [
+        "programming",
+        "coding",
+        "software development"
+      ]
+    }
+  },
+  {
+    "source": "rprogramming.json",
+    "data": {
+      "title": "Rprogramming",
+      "content": "R Programming top of page Skip to Main Content R-PROGRAMMING Enroll and Pay Summary: This course is designed for beginners who want to learn R, a popular programming language for data analysis and statistics. Students will acquire fundamental programming skills in R and learn to manipulate data, create visualizations, and perform basic statistical analysis to leverage AI/ML algorithm to make data driven decisions. Course Specifics: \u200b Introduction to R What is R? Installing R and R Studio Basic R syntax Variables and data types Simple calculations and operators\u200b \u200b Working with Data in R Data structures in R: vectors, matrices, and data frames Data input and output Subsetting and indexing data Basic data manipulation \u200b \u200b Control Structures and Functions Conditional statements (if-else) Loops (for, while) Writing and using functions Built-in functions in R \u200b \u200b Data Visualization with ggplot2 Introduction to ggplot2 Creating scatter plots, bar charts, and line graphs Customizing plot aesthetics Combining and faceting plots\u200b \u200b Data Analysis with dplyr Introduction to dplyr Filtering and selecting data Grouping and summarizing data Joining datasets \u200b \u200b Introduction to Statistics with R Descriptive statistics Inferential statistics Hypothesis testing Linear regression AI/ML library with Association Rule, Clustering, Classification, Forecasting \u200b R Projects and Reproducible Research Organizing your R projects Version control with Git and GitHub Creating dynamic reports with R Markdown Sharing and collaborating on R projects \u200b Data Visualization Beyond ggplot2 Customizing ggplot2 themes Interactive visualizations with Shiny Visualizing geographic data with leaflet Other R visualization libraries \u200b Final Projects and Course Wrap-up Students work on final projects applying what they have learned Project presentations and peer review Course review and next steps in R programming 1/3 bottom of page",
+      "url": "https://www.infotekguide.net/rprogramming",
+      "tags": [
+        "r programming",
+        "r language",
+        "statistics",
+        "data science"
+      ]
+    }
+  },
+  {
+    "source": "sql-web-developer.json",
+    "data": {
+      "title": "Sql-Web-Developer",
+      "content": "InfoTekGuide|SQL Developer top of page Skip to Main Content SQL - Database Programmer Enroll and Pay Prerequisite: Student should have basic understanding of Computer System. Course overview: SQL Database Programmer training will help to create new career growth opportunities for job seekers. Students will learn how to store, read, update, delete and manage database. Course Content: Relational Databases and SQL: An Overview Introducing SQL Retrieving Data with SQL: First Steps Using WHERE to Filter Results Joining: Getting Results from Multiple Tables Using Standard SQL Functions Working with Dates Grouping and Summarizing Results Inserting, Updating and Deleting Data Defining tables Safeguarding data with constraints Leveraging Server Programmability Administering SQL Server Databases Scheduling repeating jobs Monitoring SQL Server resources Integrating External Applications Introduction No-SQL Comparison Oracle vs MS SQL Server Project Management - Introduction Agile Scrum Project Theory topics are complemented by hands-on LAB Theory, Labs, and Reference Materials ETL ETL SSRS SQL Server Reporting Services Data Analytics ETL ETL 1/7 Staffing Support \u200b Resume Preparation Mock Interview Preparation Phone Interview Preparation Face to Face Interview Preparation Project/Technology Preparation Internship with internal project work Externship with client project work Our Salient Features: Hands-on Labs and Homework Group discussion and Case Study Course Project work Regular Quiz / Exam Regular support beyond the classroom Students can re-take the class at no cost Dedicated conf. rooms for group project work Live streaming for the remote students Video recording capability to catch up the missed class bottom of page",
+      "url": "https://www.infotekguide.net/sql-web-developer",
+      "tags": [
+        "sql",
+        "sql web",
+        "database developer",
+        "web developer"
+      ]
+    }
+  },
+  {
+    "source": "youth-computer-programming.json",
+    "data": {
+      "title": "Youth-Computer-Programming",
+      "content": "Youth Computer Programming | infotekguide top of page Skip to Main Content Youth Computer Programming These courses aim to teach students computer programming using HTML, Raptor, Mblock, JavaScript, Visual Basic, Python, and Linux. Once a student completes one course, they will be ready to take more advanced programming courses. Course content and labs are designed to encourage students to participate in class discussions and complete various projects. The course content is aligned with middle school and high school course content. Quick View Youth Computer Programming Regular Price $550.00 Sale Price $500.00 Add to Cart Quick View AI for Youth \u2013 Introduction to Artificial Intelligence Regular Price $900.00 Sale Price $750.00 Add to Cart Quick View Youth Python Programming Regular Price $900.00 Sale Price $750.00 Add to Cart Quick View Youth Robotics Programming Regular Price $550.00 Sale Price $500.00 Add to Cart Quick View Youth Visual Basic Programming Regular Price $550.00 Sale Price $500.00 Add to Cart Quick View Youth Java Script Programming Regular Price $900.00 Sale Price $750.00 Add to Cart Quick View Youth Java Programming Regular Price $900.00 Sale Price $750.00 Add to Cart Quick View Youth Linux Programming with IoT project Regular Price $550.00 Sale Price $500.00 Add to Cart bottom of page",
+      "url": "https://www.infotekguide.net/youth-computer-programming",
+      "tags": [
+        "youth",
+        "kids",
+        "children",
+        "youth programming"
+      ]
+    }
+  },
+  {
+    "source": "youth-programming-training.json",
+    "data": {
+      "title": "Youth-Programming-Training",
+      "content": "Best Youth Coding & Programming Training | Illinois | InfoTekGuide top of page Skip to Main Content Youth Programming Training Youth are our future leader, learning programming, web development, database and STEM Robotics skill at the early age would provide youth an extra boost for IT career path. We provide a wide range of training that can prepare you for the job. Our custom training content and tools/technology training coverage will make you an effective leader and provide a competitive advantage. We focus on hands-on labs and real project work in the classroom. Computer Programming Python Visual Basic Java Programming Robotics Programming Linux Programming FIRST\u00ae LEGO\u00ae League IOT Anchor 1 From May 27th Youth Programming Once a Week [3hrs/day] Duration: 22 hours Price: $400 VIEW MORE Coding Camp Daily [7 hours/day] Duration: ~35 hours/Week Price: $450 VIEW MORE FIRST LEGO LEAGUE 2021-03-21 16_10_13-(55) Chicago West Sp 2021-03-21 16_10_35-(55) Chicago West Sp 2021-03-21 16_10_13-(55) Chicago West Sp 1/11 **These programs are not accredited by the ACCET accrediting body. bottom of page",
+      "url": "https://www.infotekguide.net/youth-programming-training",
+      "tags": [
+        "youth training",
+        "youth coding",
+        "kids coding"
+      ]
+    }
+  }
+]
